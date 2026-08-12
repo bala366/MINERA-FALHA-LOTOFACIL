@@ -1,0 +1,5 @@
+<resources>
+<style name="Theme.FalhaPro" parent="android:style/Theme.Material.Light.NoActionBar">
+<item name="android:fontFamily">sans</item><item name="android:colorAccent">#A65BC2</item>
+<item name="android:statusBarColor">#6A1B9A</item><item name="android:navigationBarColor">#FFFFFF</item>
+</style></resources>

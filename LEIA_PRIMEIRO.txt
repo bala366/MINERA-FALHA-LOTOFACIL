@@ -1,0 +1,57 @@
+MINERADOR LOTOFÁCIL — FALHA PRO — 2 MÓDULOS
+
+APLICATIVO
+applicationId: br.com.mineradorlf.falhapro
+versionCode: 2
+versionName: 1.1.0
+
+Isso ATUALIZA somente o Falha PRO anterior e NÃO conflita com os outros aplicativos Lotofácil.
+
+CARREGAMENTO
+Carregar TXT é funcionamento inicial. Não é módulo.
+
+MÓDULO 1 — FALHA INTEIRA
+- mede tendência somente 8/9/10 repetidas;
+- 10 repetidas => bloco 5;
+- 9 repetidas => bloco 6;
+- 8 repetidas => bloco 7;
+- combinação inteira manda no score;
+- subcombinações menores só confirmam/desempatam;
+- mede histórico, evolução recente e Acende/Apaga;
+- espelho também é medido como bloco inteiro de entrada/retorno;
+- gera jogo apenas dentro dos padrões e nunca aceita jogo que já fez 15.
+
+MÓDULO 2 — FALHA CORTADA / PICADA
+- mesmo tamanho final 5/6/7 conforme tendência;
+- constrói o bloco com pedaços fortes e sem repetir dezenas;
+- exemplos para 6: 5+1, 4+2, 3+3, 4+1+1, 3+2+1, 2+2+2;
+- exemplos para 7: 6+1, 5+2, 4+3, 5+1+1, 4+2+1, 3+3+1, 3+2+2, 2+2+2+1;
+- cada pedaço tem que ser forte;
+- depois a combinação inteira é medida de novo;
+- se o bloco inteiro for fraco, o encaixe é descartado;
+- aplica a mesma lógica de recorte no espelho;
+- gera jogo + PDF.
+
+PESOS
+Falha inteira tem peso principal.
+Falha parcial é secundária.
+Evolução e Acende/Apaga entram no score.
+
+PADRÕES FINAIS
+Soma, linhas, colunas, pares, primos, Fibonacci, miolo, borda e cruz.
+Somente 8, 9 ou 10 repetidas.
+Jogo que já fez 15 pontos é descartado.
+
+IMPORTANTE
+Este ZIP NÃO contém .github nem workflow.
+O workflow deve ser criado separadamente no GitHub.
+
+
+ATUALIZAÇÃO 1.2.0 — PROGRESSO VISÍVEL
+- barra horizontal de 0 a 100%;
+- mostra etapa atual;
+- mostra combinação atual/total nas etapas do Módulo 1;
+- mostra tempo decorrido em tempo real;
+- mostra estimativa de tempo restante;
+- o relógio continua atualizando mesmo se uma etapa pesada ficar vários segundos no mesmo percentual;
+- conclusão marca 100%.
